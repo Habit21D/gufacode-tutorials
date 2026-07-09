@@ -48,6 +48,28 @@
 - ✅ **纯静态站点**，加载飞快
 - ✅ 附赠 [**开发者工具箱**](https://www.gufacode.com/tools/)：JSON 格式化、Base64、JWT 解析等 17+ 款纯本地在线工具
 
+## 📌 免费速查表 & 面试题 & 学习路线图
+
+以下是本仓库直接可读的精选资料，收藏备查，深入学习请点进对应教程：
+
+**技术速查表（Cheatsheet）**
+- [Git 命令速查表](./docs/cheatsheet/git-cheatsheet.md)
+- [正则表达式速查表](./docs/cheatsheet/regex-cheatsheet.md)
+- [Linux 命令速查表](./docs/cheatsheet/linux-cheatsheet.md)
+- [SQL 语句速查表](./docs/cheatsheet/sql-cheatsheet.md)
+
+**面试题精选（含答案）**
+- [前端面试题精选](./docs/interview/frontend-interview.md)
+- [后端面试题精选](./docs/interview/backend-interview.md)
+- [算法与数据结构面试题精选](./docs/interview/algorithm-interview.md)
+
+**学习路线图（2026 版）**
+- [AI 大模型开发学习路线图](./docs/roadmap/ai-roadmap.md)
+- [前端开发学习路线图](./docs/roadmap/frontend-roadmap.md)
+- [后端开发学习路线图](./docs/roadmap/backend-roadmap.md)
+
+> 更多内容持续更新中。完整教程请访问 **[www.gufacode.com](https://www.gufacode.com)**
+
 ## 快速开始
 
 直接访问 **[www.gufacode.com](https://www.gufacode.com)** 即可在线阅读，无需任何配置。
